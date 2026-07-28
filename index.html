@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DigitalShift — Transformación Digital & Automatización</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->   
+  <nav class="nav" id="nav">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#top" class="brand">
+          <img src="../Korumanalytics_pagina/korum-logo1.png" alt="Korum Analytics" class="brand__logo" />
+        <span class="brand__name">Korum Analytics</span>
+        </a>
+        <div class="nav-links">
+          <a href="#servicios">Servicios</a>
+          <a href="#tecnologias">Tecnologías</a>
+          <a href="#quienes-somos">Quienes Somos</a>
+          <a href="#contacto" class="nav-cta">Contactar</a>
+        </div>
+        <button class="nav-mobile-toggle" id="mobileToggle" aria-label="Menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#servicios" onclick="closeMenu()">Servicios</a>
+    <a href="#tecnologias" onclick="closeMenu()">Tecnologías</a>
+    <a href="#quienes-somos" onclick="closeMenu()">Proceso</a>
+    <a href="#contacto" class="nav-cta" onclick="closeMenu()">Contactar</a>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="inicio">
+    <div class="hero-grid"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-orb hero-orb-3"></div>
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            Transformación Digital a Tu Medida
+          </div>
+          <h1 class="hero-title fade-in delay-1">
+            Automatizamos empresas <span class="gradient-text">Multiplicamos resultados</span>
+          </h1>
+          <p class="hero-subtitle fade-in delay-3">
+            Software a medida, inteligencia artificial y automatización que eliminan tareas repetitivas, optimizan procesos y aceleran el crecimiento de tu negocio.
+          </p>
+          <div class="hero-buttons fade-in delay-5">
+            <a href="#contacto" class="btn-primary">
+              Iniciar Proyecto
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#servicios" class="btn-ghost">
+              Descubrir Servicios
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <div class="hero-stat-number">150+</div>
+              <div class="hero-stat-label">Proyectos Entregados</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-number">98%</div>
+              <div class="hero-stat-label">Satisfacción Cliente</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-number">40%</div>
+              <div class="hero-stat-label">Reducción Costos</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-illustration">
+          <div class="hero-illustration-inner">
+            <div class="hero-dashboard">
+              <div class="dashboard-header">
+                <div class="dashboard-dot dot-r"></div>
+                <div class="dashboard-dot dot-y"></div>
+                <div class="dashboard-dot dot-g"></div>
+                <span style="font-size:0.75rem;color:#64748B;margin-left:auto;font-family:monospace;">analytics.live</span>
+              </div>
+              <div class="dashboard-body">
+                <div class="dashboard-metric">
+                  <div class="metric-item">
+                    <div class="metric-value"><span>2.4</span>M</div>
+                    <div class="metric-label">Procesos</div>
+                    <div class="metric-change metric-up">+18% <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="18 15 12 9 6 15"></polyline></svg></div>
+                  </div>
+                  <div class="metric-item">
+                    <div class="metric-value"><span>98.7</span>%</div>
+                    <div class="metric-label">Eficiencia</div>
+                    <div class="metric-change metric-up">+5.2% <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="18 15 12 9 6 15"></polyline></svg></div>
+                  </div>
+                  <div class="metric-item">
+                    <div class="metric-value"><span>0.3</span>s</div>
+                    <div class="metric-label">Latencia</div>
+                    <div class="metric-change metric-down">-42% <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+                  </div>
+                </div>
+                <div class="dashboard-row">
+                  <div class="dashboard-bar bar-1"></div>
+                </div>
+                <div class="dashboard-row">
+                  <div class="dashboard-bar bar-2"></div>
+                </div>
+                <div class="dashboard-row">
+                  <div class="dashboard-bar bar-3"></div>
+                </div>
+                <div class="dashboard-row">
+                  <div class="dashboard-bar bar-4"></div>
+                </div>
+                <div class="chart-area">
+                  <div class="chart-col"></div>
+                  <div class="chart-col"></div>
+                  <div class="chart-col"></div>
+                  <div class="chart-col"></div>
+                  <div class="chart-col"></div>
+                  <div class="chart-col"></div>
+                  <div class="chart-col"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="arrow"></div>
+    </div>
+  </section>
+  <!-- ============ TRUST / MARQUEE ============ -->
+  <section class="trust-section">
+    <div class="trust-label">Confían en nosotros</div>
+    <div style="overflow: hidden;">
+      <div class="trust-marquee">
+        <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg> TechCorp</div>
+        <div class="trust-item"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/></svg> FinGlobal</div>
+        <div class="trust-item"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/></svg> DataFirst</div>
+        <div class="trust-item"><svg viewBox="0 0 24 24"><polygon points="12 2 2 22 22 22"/></svg> ApexLogistics</div>
+        <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3z"/></svg> CloudNova</div>
+        <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg> MediHealth</div>
+        <div class="trust-item"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/></svg> RetailMax</div>
+        <div class="trust-item"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/></svg> EnergyPro</div>
+        <div class="trust-item"><svg viewBox="0 0 24 24"><polygon points="12 2 2 22 22 22"/></svg> BuildSmart</div>
+        <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3z"/></svg> EduTech</div>
+        <!-- Duplicados para loop infinito -->
+        <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg> TechCorp</div>
+        <div class="trust-item"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/></svg> FinGlobal</div>
+        <div class="trust-item"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/></svg> DataFirst</div>
+        <div class="trust-item"><svg viewBox="0 0 24 24"><polygon points="12 2 2 22 22 22"/></svg> ApexLogistics</div>
+        <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3z"/></svg> CloudNova</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <!-- ============ SERVICES ============ -->
+<section id="servicios" class="services-section">
+  <div class="container">
+    <div class="section-header hidden">
+      <div class="section-tag">Nuestros Servicios</div>
+      <h2 class="section-title">Soluciones que transforman tu empresa</h2>
+      <p class="section-desc">Creamos tecnología a la medida de tus necesidades, integrando automatización, desarrollo y análisis de datos en un ecosistema coherente.</p>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="services-grid">
+      
+      <!-- Tarjeta 1  Automatizacion de procesos -->
+      <div class="service-card hidden">
+        <div class="service-icon-wrap icon-blue">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+        </div>
+        <h3>Automatización de Procesos</h3>
+        <p>Elimina tareas repetitivas y reduce errores humanos con flujos de trabajo inteligentes que operan 24/7 sin intervención.</p>
+        <div class="link open-modal" data-service="automatizacion">
+          Saber más
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </div>
+      </div>
+
+      <!-- Tarjeta 2 (Destacada / Activa) Desarrollo de sofware -->
+      <div class="service-card active hidden">
+        <div class="service-icon-wrap icon-green">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        </div>
+        <h3>Desarrollo de Software</h3>
+        <p>Aplicaciones web, móviles y de escritorio diseñadas específicamente para resolver los desafíos únicos de tu negocio.</p>
+        <div class="link open-modal" data-service="software">
+          Saber más
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </div>
+      </div>
+
+      <!-- Tarjeta 3  Bussiness Intelligence-->
+      <div class="service-card hidden">
+        <div class="service-icon-wrap icon-purple">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 9l-5 5-4-4-3 3"/></svg>
+        </div>
+        <h3>Business Intelligence</h3>
+        <p>Dashboards interactivos, reportes en tiempo real y análisis predictivo para tomar decisiones basadas en datos, no en intuición.</p>
+        <div class="link open-modal" data-service="bi">
+          Saber más
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </div>
+      </div>
+
+      <!-- Tarjeta 4 -->
+      <div class="service-card hidden">
+        <div class="service-icon-wrap icon-orange">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </div>
+        <h3>Optimización de Procesos</h3>
+        <p>Auditoría y rediseño de procesos operativos para maximizar eficiencia, reducir costos y mejorar la experiencia del cliente.</p>
+        <div class="link open-modal" data-service="procesos">
+          Saber más
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </div>
+      </div>
+
+      <!-- Tarjeta 5 -->
+      <div class="service-card hidden">
+        <div class="service-icon-wrap icon-blue">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <h3>Integración de sistemas</h3>
+        <p>Conectamos tus sistemas existentes con plataformas de terceros, creando un ecosistema digital unificado y eficiente.</p>
+        <div class="link open-modal" data-service="apis">
+          Saber más
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </div>
+      </div> 
+
+      <!-- Tarjeta 6 -->
+      <div class="service-card hidden">
+        <div class="service-icon-wrap icon-green">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3>Consultoría Tecnológica</h3>
+        <p>Asesoramiento estratégico para definir la hoja de ruta digital de tu empresa, identificando oportunidades de mejora.</p>
+        <div class="link open-modal" data-service="consultoria">
+          Saber más
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- ============ METRICS ============ -->
+  <section class="metrics-section">
+    <div class="container">
+      <div class="metrics-grid">
+        <div class="metric-card hidden">
+          <div class="metric-card-number">30+</div>
+          <div class="metric-card-label">Proyectos Exitosos</div>
+          <div class="metric-card-line"></div>
+        </div>
+        <div class="metric-card hidden">
+          <div class="metric-card-number">40%</div>
+          <div class="metric-card-label">Reducción Promedio de Costos</div>
+          <div class="metric-card-line"></div>
+        </div>
+        <div class="metric-card hidden">
+          <div class="metric-card-number">3x</div>
+          <div class="metric-card-label">Aceleración en Entregas</div>
+          <div class="metric-card-line"></div>
+        </div>
+        <div class="metric-card hidden">
+          <div class="metric-card-number">98%</div>
+          <div class="metric-card-label">Clientes Satisfechos</div>
+          <div class="metric-card-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TECH STACK ============ -->
+  <section id="tecnologias" class="tech-section">
+    <div class="container">
+      <div class="section-header hidden">
+        <div class="section-tag" style="background:rgba(37,99,235,0.15);color:#60A5FA;">Stack Tecnológico</div>
+        <h2 class="section-title">Tecnologías de clase mundial</h2>
+        <p class="section-desc">Utilizamos las herramientas más robustas y probadas del mercado para garantizar escalabilidad, seguridad y rendimiento.</p>
+        <div class="section-line"></div>
+      </div>
+      <div class="tech-grid">
+        <div class="tech-card hidden">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          <h4>Python</h4>
+          <span>Automatización & IA</span>
+        </div>
+        <div class="tech-card hidden">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          <h4>Power BI</h4>
+          <span>Visualización de Datos</span>
+        </div>
+        <div class="tech-card hidden">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          <h4>SQL</h4>
+          <span>Bases de Datos</span>
+        </div>
+        <div class="tech-card hidden">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="#EF4444" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          <h4>Oracle</h4>
+          <span>Enterprise DB</span>
+        </div>
+        <div class="tech-card hidden">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          <h4>PostgreSQL</h4>
+          <span>Base Relacional Open</span>
+        </div>
+        <!--<div class="tech-card hidden">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/></svg>
+          <h4>Docker</h4>
+          <span>Contenedores</span>
+        </div> -->
+        <div class="tech-card hidden">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="#F97316" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          <h4>Git</h4>
+          <span>Control de Versiones</span>
+        </div>
+        <div class="tech-card hidden">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="#22C55E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <h4>Excel</h4>
+          <span>Análisis & Macros</span>
+        </div>
+       <!--<div class="tech-card hidden">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="#8B5CF6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          <h4>APIs</h4>
+          <span>Integraciones REST</span>
+        </div> -->
+        <div class="tech-card hidden">
+          <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="#22C55E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          <h4>Automatización</h4>
+          <span>Workflows</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section id="proceso" class="process-section">
+    <div class="container">
+      <div class="section-header hidden">
+        <div class="section-tag">Nuestro Proceso</div>
+        <h2 class="section-title">De la idea a la ejecución</h2>
+        <p class="section-desc">Metodología ágil probada que garantiza transparencia, calidad y entregas puntuales en cada proyecto.</p>
+        <div class="section-line"></div>
+      </div>
+      <div class="process-steps">
+        <div class="process-line hidden"></div>
+        <div class="process-step hidden">
+          <div class="step-number">1</div>
+          <h3>Descubrimiento</h3>
+          <p>Analizamos tus procesos, identificamos cuellos de botella y definimos objetivos medibles.</p>
+          <svg class="step-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        </div>
+        <div class="process-step hidden">
+          <div class="step-number">2</div>
+          <h3>Diseño</h3>
+          <p>Arquitectura técnica, prototipos y planificación detallada con milestones claros.</p>
+          <svg class="step-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        </div>
+        <div class="process-step hidden">
+          <div class="step-number">3</div>
+          <h3>Desarrollo</h3>
+          <p>Construcción iterativa con sprints, revisiones contínuas y feedback constante.</p>
+          <svg class="step-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        </div>
+        <div class="process-step hidden">
+          <div class="step-number">4</div>
+          <h3>Despliegue</h3>
+          <p>Entrega en producción, capacitación al equipo y soporte continuo post-lanzamiento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES / WHY US ============ -->
+  <section class="features-section">
+    <div class="container">
+      <div class="section-header hidden">
+        <div class="section-tag">¿Por qué nosotros?</div>
+        <h2 class="section-title">La diferencia que marca resultados</h2>
+        <p class="section-desc">Toda la información compartida con Korum Analytics es tratada bajo estrictos acuerdos de confidencialidad y las mejores prácticas de seguridad, garantizando la protección de los datos, procesos y activos digitales de nuestros clientes.</p>
+        <div class="section-line"></div>
+      </div>
+      <div class="features-grid">
+        <div class="features-visual hidden">
+          <div class="features-visual-inner">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+              <div style="background:var(--white);border-radius:12px;padding:20px;box-shadow:var(--shadow);animation: fadeInUp 0.6s ease 0.3s forwards;opacity:0;">
+                <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:8px;">Eficiencia Operativa</div>
+                <div style="font-size:1.8rem;font-weight:800;color:var(--dark);">+65%</div>
+                <div style="width:100%;height:6px;background:#E2E8F0;border-radius:3px;margin-top:12px;overflow:hidden;"><div style="width:65%;height:100%;background:linear-gradient(90deg,#22C55E,#4ADE80);border-radius:3px;"></div></div>
+              </div>
+              <div style="background:var(--white);border-radius:12px;padding:20px;box-shadow:var(--shadow);animation: fadeInUp 0.6s ease 0.5s forwards;opacity:0;">
+                <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:8px;">Tiempo de Respuesta</div>
+                <div style="font-size:1.8rem;font-weight:800;color:var(--dark);">-40%</div>
+                <div style="width:100%;height:6px;background:#E2E8F0;border-radius:3px;margin-top:12px;overflow:hidden;"><div style="width:40%;height:100%;background:linear-gradient(90deg,#2563EB,#3B82F6);border-radius:3px;"></div></div>
+              </div>
+              <div style="background:var(--white);border-radius:12px;padding:20px;box-shadow:var(--shadow);grid-column:1/-1;animation: fadeInUp 0.6s ease 0.7s forwards;opacity:0;">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+                  <div style="font-size:0.8rem;color:var(--text-muted);">ROI Anual</div>
+                  <div style="font-size:1.5rem;font-weight:800;color:var(--dark);">320%</div>
+                </div>
+                <div style="display:flex;align-items:flex-end;gap:6px;height:60px;">
+                  <div style="flex:1;background:linear-gradient(to top,#2563EB,#3B82F6);border-radius:4px 4px 0 0;height:40%;animation:grow-bar 0.8s ease 1s forwards;opacity:0;transform-origin:bottom;"></div>
+                  <div style="flex:1;background:linear-gradient(to top,#2563EB,#3B82F6);border-radius:4px 4px 0 0;height:55%;animation:grow-bar 0.8s ease 1.1s forwards;opacity:0;transform-origin:bottom;"></div>
+                  <div style="flex:1;background:linear-gradient(to top,#2563EB,#3B82F6);border-radius:4px 4px 0 0;height:70%;animation:grow-bar 0.8s ease 1.2s forwards;opacity:0;transform-origin:bottom;"></div>
+                  <div style="flex:1;background:linear-gradient(to top,#22C55E,#4ADE80);border-radius:4px 4px 0 0;height:95%;animation:grow-bar 0.8s ease 1.3s forwards;opacity:0;transform-origin:bottom;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="features-list">
+          <div class="feature-item hidden">
+            <div class="feature-check">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div>
+              <h4>Entrega Rápida</h4>
+              <p>Sprints de 2 semanas con demostraciones funcionales. Ves resultados reales desde la primera semana.</p>
+            </div>
+          </div>
+          <div class="feature-item hidden">
+            <div class="feature-check">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div>
+              <h4>Código Limpio</h4>
+              <p>Arquitectura modular, documentación completa y estándares de la industria para facilitar el mantenimiento.</p>
+            </div>
+          </div>
+          <div class="feature-item hidden">
+            <div class="feature-check">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div>
+              <h4>Escalabilidad Garantizada</h4>
+              <p>Soluciones diseñadas para crecer contigo. De cientos a millones de usuarios sin reescribir código.</p>
+            </div>
+          </div>
+          <div class="feature-item hidden">
+            <div class="feature-check">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div>
+              <h4>Soporte Continuo</h4>
+              <p>Acompañamiento post-entrega con monitoreo, actualizaciones y optimización permanente de rendimiento.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ 
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header hidden">
+        <div class="section-tag">Testimonios</div>
+        <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+        <p class="section-desc">Empresas de distintos sectores han transformado sus operaciones con nuestras soluciones.</p>
+        <div class="section-line"></div>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card hidden">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">"Redujimos el tiempo de procesamiento de reportes de 3 días a 15 minutos. La inversión se recuperó en el primer trimestre."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MC</div>
+            <div class="testimonial-author-info">
+              <h5>María Carrera</h5>
+              <span>CFO, FinGlobal Corp</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card hidden">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">"El equipo de DigitalShift entendió perfectamente nuestras necesidades. El dashboard de BI que desarrollaron es la herramienta más usada en la empresa."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">RL</div>
+            <div class="testimonial-author-info">
+              <h5>Ricardo López</h5>
+              <span>Director de Operaciones, TechCorp</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card hidden">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">"Automatizaron todo nuestro flujo de facturación. Pasamos de 20 errores semanales a cero. Increíble trabajo y profesionalismo."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AP</div>
+            <div class="testimonial-author-info">
+              <h5>Ana Pérez</h5>
+              <span>Gerente de TI, MediHealth</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- ============ CTA ============ -->
+  <section id="contacto" class="cta-section">
+    <div class="cta-ring cta-ring-1"></div>
+    <div class="cta-ring cta-ring-2"></div>
+    <div class="container">
+      <div class="cta-inner hidden">
+        <div class="section-tag" style="background:rgba(37,99,235,0.15);color:#60A5FA;">Comienza Hoy</div>
+        <h2 class="section-title">¿Listo para transformar tu empresa?</h2>
+        <p class="section-desc">Agenda una consulta gratuita y descubre cómo la tecnología puede multiplicar la productividad de tu equipo.</p>
+        <a href="https://wa.me/message/HY457HU4J2J4L1" class="btn-primary" style="animation: pulse-glow 3s infinite;">
+          Hablar con un Experto
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+   <!--QUIENES SOMOS-->
+  <section id="quienes-somos" class="cta-section">
+    <div class="cta-ring cta-ring-1"></div>
+    <div class="cta-ring cta-ring-2"></div>
+    <div class="container">
+      <div class="cta-inner hidden">
+        <!--<div class="section-tag" style="background:rgba(37,99,235,0.15);color:#60A5FA;">Comienza Hoy</div> -->
+        <h2 class="section-title">Nuestra Visión</h2>
+      <p class="section-desc">En Korum Analytics unimos la precisión de la ingeniería
+industrial con la potencia del desarrollo de software y la
+arquitectura de datos. Nos especializamos en diseñar flujos de
+trabajo eficientes y automatizados para empresas en
+crecimiento.
+
+No vendemos simplemente líneas de código ni plantillas
+estáticas; desarrollamos y entregamos sistemas operativos
+automatizados y robustos que eliminan el error humano, liberan
+tiempo estratégico y brindan claridad absoluta a los líderes de
+negocios..</p>
+<!-- este es otra frase
+       <div class="pillars-container">
+  <h2 class="section-title">Nuestros Pilares</h2>
+  
+ 
+    <li class="pillar-item">
+      <strong>Precisión Quirúrgica:</strong> Optimizamos y reestructuramos tus procesos bajo principios <em>Lean</em> antes de automatizarlos, asegurando que cada flujo aporte valor real.
+    </li>
+    <li class="pillar-item">
+      <strong>Automatización de Alto Impacto:</strong> Convertimos operaciones manuales que toman horas en pipelines de datos y flujos automáticos que se ejecutan en segundos.
+    </li>
+    <li class="pillar-item">
+      <strong>Decisiones basadas en Datos:</strong> Centralizamos la información de tu empresa en una única fuente de verdad, permitiéndote liderar con tableros interactivos y métricas en tiempo real.
+    </li>
+  </ol>
+</div>-->
+
+</section>
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+  <div class="footer-brand">
+    <img src="../Korumanalytics_pagina/korum-logo1.png" alt="Logo Korum Analytics" class="footer-logo">
+    <span>Korum Analytics</span>
+  </div>
+  <p class="footer-about">
+    Transformamos empresas mediante tecnología inteligente. Automatización, desarrollo de software y Business Intelligence para un futuro más eficiente.
+  </p>
+</div>
+        <div class="footer-col">
+          <h4>Servicios</h4>
+          <a href="#">Automatización</a>
+          <a href="#">Desarrollo Software</a>
+          <a href="#">Business Intelligence</a>
+          <a href="#">Consultoría</a>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <a href="#">Sobre Nosotros</a>
+          
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <a href="mailto:contacto@digitalshift.com">korumanalytics03@gmail.com</a>
+          <a href="https://wa.me/573195907427?text=Hola,%20me%20interesa%20ver%20el%20cat%C3%A1logo">+57(300) 366-2629</a>
+          <a href="#">LinkedIn</a>
+          <a href="https://www.tiktok.com/@korum.analytics?_r=1&_t=ZS-98PrZyG6yIu">TikTok</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+  <p>Korum Analytics. Todos los derechos reservados.</p>
+  <div class="footer-socials">
+    <!-- LinkedIn -->
+    <a href="#" aria-label="LinkedIn" class="social-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+        <rect x="2" y="9" width="4" height="12"/>
+        <circle cx="4" cy="4" r="2"/>
+      </svg>
+    </a>
+
+    <!-- Instagram -->
+    <a href="https://www.instagram.com/korumanalytics03/" aria-label="Instagram" class="social-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+      </svg>
+    </a>
+
+    <!-- TikTok -->
+    <a href="https://www.tiktok.com/@korum.analytics?_r=1&_t=ZS-98PrZyG6yIu" aria-label="TikTok" class="social-btn tiktok-btn">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M19.589 6.686a4.793 4.793 0 0 1-3.77-4.245V2h-3.445v13.672a2.896 2.896 0 1 1-2.896-2.892c.32 0 .633.056.927.163V9.41a6.332 6.332 0 1 0 5.414 6.262V9.437a8.212 8.212 0 0 0 4.77 1.526V7.518a4.81 4.81 0 0 1-1.000-.832z"/>
+      </svg>
+    </a>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/573195907427?text=Hola,%20me%20interesa%20ver%20el%20cat%C3%A1logo" aria-label="WhatsApp" class="social-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+      </svg>
+    </a>
+  </div>
+</div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+  <!-- ================= MODAL ================= -->
+
+<div id="serviceModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close-modal">&times;</span>
+
+        <div id="modalBody">
+
+        </div>
+
+    </div>
+
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
